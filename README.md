@@ -8,7 +8,6 @@ A full-stack MERN application for managing office assets, employee allocations, 
 -  User Management
 -  Asset Management
 -  Asset Allocation & Return
--  QR Code Scanner for Asset Registration and Retrieval
 -  Damage & Lost Asset Requests
 -  Support Ticket Management
 -  Email Verification
